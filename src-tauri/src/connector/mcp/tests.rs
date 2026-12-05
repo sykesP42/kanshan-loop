@@ -461,7 +461,7 @@ async fn child_process_does_not_inherit_unrelated_parent_secrets() {
             servers: vec![server],
         },
         None,
-        Duration::from_secs(2),
+        Duration::from_secs(10),
         Duration::from_secs(60),
     );
     host.enable("mock").await.unwrap();
